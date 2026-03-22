@@ -7,22 +7,24 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { education } from "@/data/education";
 import { skills, type SkillCategory } from "@/data/skills";
-import { StarHeader } from "@/components/shared/star-header";
+import { StarsCanvas } from "@/components/star-background";
+;
 
 const achievements = [
-  { highlight: "$1,500", label: "Nillion Track Prize — Hacker House Goa 2024" },
-  { highlight: "$600", label: "Move it with Aptos Hackathon" },
-  { highlight: "$500", label: "Optimum Hacknet @ MIT" },
-  { highlight: "$500", label: "Marbelism Track — HACKSRM 5.0 2024" },
-  { highlight: "1st", label: "Appthon 1.0 Winner" },
-  { highlight: "Co-Chair", label: "MIT Bitcoin Expo — Hackathon & Marketing" },
-  { highlight: "Convener", label: "University Technical Team — 40% engagement increase" },
+  { highlight: "5+ Years", label: "Frontend Development Experience" },
+  { highlight: "10+", label: "Projects Completed (Web Apps & Websites)" },
+  { highlight: "React", label: "Built scalable apps using React & Next.js" },
+  { highlight: "UI/UX", label: "Pixel-perfect responsive designs" },
+  { highlight: "NYSC", label: "Batch A Stream 2 Member" },
+  { highlight: "AltSchool", label: "Backend Engineering Diploma (In Progress)" },
+  { highlight: "Freelance", label: "Upwork & Independent Client Projects" },
 ];
 
 export default function AboutPage() {
   return (
     <>
-      <StarHeader>
+    
+      <StarsCanvas>
         <div className="container mx-auto px-4 py-12 md:px-6 md:py-24">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -38,12 +40,12 @@ export default function AboutPage() {
             </p>
           </motion.div>
         </div>
-      </StarHeader>
+      </StarsCanvas>
 
       <section className="pb-12 md:pb-24">
         <div className="container mx-auto px-4 md:px-6">
-          {/* Bio + Skills — 2-column grid */}
           <div className="grid gap-8 md:grid-cols-2">
+            
             {/* Left — Bio + Education */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -53,23 +55,26 @@ export default function AboutPage() {
               <h2 className="mb-4 text-2xl font-bold">Who I Am</h2>
               <Card>
                 <CardContent className="space-y-4 p-6 leading-relaxed">
-                  <p>
-                    I&apos;m Achyut Katiyar, a software engineer pursuing a Master&apos;s in
-                    Computer Science at Northeastern University. I build full-stack applications and
-                    decentralized systems — from production websites serving thousands of users to
-                    blockchain platforms that have won multiple hackathon prizes.
-                  </p>
-                  <p>
-                    I&apos;m currently Co-Chair of Hackathon and Marketing for the MIT Bitcoin Expo,
-                    where I built the official event website and coordinate the 36-hour hackathon. I
-                    also serve as a Teaching Assistant for CS2000 at Northeastern.
-                  </p>
-                  <p>
-                    My work spans the full stack — Next.js, React, Node.js, TypeScript on the
-                    frontend and backend, Solidity and TEALScript for smart contracts, Python for
-                    data analysis and ML, and Docker/Kubernetes for infrastructure. I&apos;ve won
-                    over $3,000 in hackathon prizes and built projects used by thousands.
-                  </p>
+               <p>
+  I&apos;m Wada Gift, also known as OG Tech, a Software Engineer with over five
+  years of experience building modern, scalable web applications. While my core
+  strength is in frontend development, I also work across the backend to build
+  complete, production-ready systems.
+</p>
+
+<p>
+  I specialize in technologies like JavaScript, React, and Next.js for building
+  high-performance user interfaces, and I am expanding my backend expertise with
+  Node.js and modern server-side architectures through my AltSchool engineering
+  program.
+</p>
+
+<p>
+  I have built and deployed real-world applications including dashboards, NGO
+  platforms, and business websites, focusing on performance, clean code, and
+  great user experience. My goal is to grow into a world-class full-stack
+  engineer delivering scalable solutions end-to-end.
+</p>
                 </CardContent>
               </Card>
 
@@ -134,7 +139,7 @@ export default function AboutPage() {
             </motion.div>
           </div>
 
-          {/* Achievements — full-width highlight section */}
+          {/* Achievements */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

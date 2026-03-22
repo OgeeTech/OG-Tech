@@ -7,19 +7,20 @@ import { ContactForm } from "@/components/contact/contact-form";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { socialLinks } from "@/data/social";
 import { getIconComponent } from "@/lib/icons";
-import { StarHeader } from "@/components/shared/star-header";
+import { StarsCanvas } from "@/components/star-background";
 
 export default function ContactPage() {
   return (
     <>
-      <StarHeader>
+    <StarsCanvas>
+      
         <div className="container mx-auto px-4 py-12 md:px-6 md:py-24">
           <SectionHeader
             title="Get In Touch"
             subtitle="Have a project in mind or want to collaborate? I'd love to hear from you!"
           />
         </div>
-      </StarHeader>
+      </StarsCanvas>
 
       <div className="container mx-auto px-4 pb-12 md:px-6 md:pb-24">
         <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">

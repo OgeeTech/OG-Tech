@@ -11,20 +11,20 @@ export interface Education {
 
 export const education: Education[] = [
   {
-    id: "northeastern",
-    degree: "Master's in Computer Science",
-    institution: "Northeastern University",
-    location: "Boston, Massachusetts, USA",
-    startDate: "January 2025",
-    endDate: "May 2027",
+    id: "unical",
+    degree: "Bachelor of Science in Computer Science",
+    institution: "University of Calabar",
+    location: "Calabar, Nigeria",
+    startDate: "February 2018",
+    endDate: "March 2024",
   },
   {
-    id: "srm",
-    degree: "Bachelor of Science in Computer Science",
-    institution: "SRM University - AP",
-    location: "Vijayawada, India",
-    startDate: "October 2020",
-    endDate: "May 2024",
-    gpa: "8.3/10.00",
+    id: "altschool",
+    degree: "Diploma in Backend Engineering",
+    institution: "Altschool Africa",
+    location: "Lagos, Nigeria",
+    startDate: "January 2025",
+    endDate: "March 2026",
+  
   },
 ];

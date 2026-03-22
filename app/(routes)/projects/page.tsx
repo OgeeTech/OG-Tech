@@ -6,6 +6,7 @@ import { ProjectCard } from "@/components/projects/project-card";
 import { Badge } from "@/components/ui/badge";
 import { projects } from "@/data/projects";
 import { StarHeader } from "@/components/shared/star-header";
+import { StarsCanvas } from "@/components/star-background";
 
 // Sort technologies by usage frequency (most used first), then alphabetically for ties
 const technologyCounts = new Map<string, number>();
@@ -35,7 +36,9 @@ export default function ProjectsPage() {
 
   return (
     <>
-      <StarHeader>
+  
+    
+        <StarsCanvas >
         <div className="container mx-auto px-4 py-12 md:px-6 md:py-24">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -51,7 +54,7 @@ export default function ProjectsPage() {
             </p>
           </motion.div>
         </div>
-      </StarHeader>
+      </StarsCanvas>
 
       <div className="container mx-auto px-4 pb-12 md:px-6 md:pb-24">
         <motion.div

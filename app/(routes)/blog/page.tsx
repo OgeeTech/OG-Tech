@@ -7,7 +7,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { Input } from "@/components/ui/input";
 import { useState } from "react";
-import { StarHeader } from "@/components/shared/star-header";
+import { StarsCanvas } from "@/components/star-background";
 
 export default function BlogPage() {
   const [email, setEmail] = useState("");
@@ -23,7 +23,9 @@ export default function BlogPage() {
 
   return (
     <>
-      <StarHeader>
+<StarsCanvas>
+      
+
         <div className="container mx-auto px-4 py-12 md:px-6 md:py-24">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -45,7 +47,7 @@ export default function BlogPage() {
             </p>
           </motion.div>
         </div>
-      </StarHeader>
+      </StarsCanvas>
 
       <div className="container mx-auto px-4 pb-12 md:px-6 md:pb-24">
         <div className="mx-auto mt-16 grid max-w-5xl gap-8 md:grid-cols-2 lg:grid-cols-3">

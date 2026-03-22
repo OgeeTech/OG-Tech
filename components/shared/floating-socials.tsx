@@ -57,6 +57,7 @@ import LinkedInIcon from "@/public/svg/LinkedInIcon";
 import MediumIcon from "@/public/svg/MediumIcon";
 import TwitterIcon from "@/public/svg/TwitterIcon";
 import YoutubeIcon from "@/public/svg/YoutubeIcon";
+import FacebookIcon from "@/public/svg/FacebookIcon";
 
 export default function FloatingSocials() {
   return (
@@ -67,7 +68,7 @@ export default function FloatingSocials() {
         {/* The Social Links - Hidden by default, shown on group hover */}
         <div className="hidden group-hover:block transition-all duration-500">
           <Link 
-            href="https://github.com/offiongbassey" 
+            href="https://github.com/ogeetech" 
             target="_blank" 
             className="absolute p-1 bg-[#d9edf9] rounded-full -top-5 left-3 z-50 hover:scale-110 transition-transform"
           >
@@ -75,7 +76,7 @@ export default function FloatingSocials() {
           </Link>
 
           <Link 
-            href="https://www.linkedin.com/in/offiong-bassey-dev" 
+            href="www.linkedin.com/in/wada-gift-b62967164" 
             target="_blank" 
             className="absolute p-1 bg-[#d9edf9] rounded-full -top-5 right-4 z-50 hover:scale-110 transition-transform"
           >
@@ -83,7 +84,7 @@ export default function FloatingSocials() {
           </Link>
 
           <Link 
-            href="https://twitter.com/OffiongBassi" 
+            href="https://x.com/Ogee_tech" 
             target="_blank" 
             className="absolute p-1 bg-[#d9edf9] rounded-full top-14 -left-8 z-50 hover:scale-110 transition-transform"
           >
@@ -91,7 +92,7 @@ export default function FloatingSocials() {
           </Link>
 
           <Link 
-            href="https://www.instagram.com/offiong_bassi" 
+            href="https://www.instagram.com/wadagift/" 
             target="_blank" 
             className="absolute p-1 bg-[#d9edf9] rounded-full top-14 -right-8 z-50 hover:scale-110 transition-transform"
           >
@@ -99,7 +100,7 @@ export default function FloatingSocials() {
           </Link>
 
           <Link 
-            href="https://medium.com/@offiongbassey99" 
+            href="https://medium.com/@wgift41" 
             target="_blank" 
             className="absolute p-1 bg-[#d9edf9] rounded-full top-[130px] left-3 z-50 hover:scale-110 transition-transform"
           >
@@ -107,11 +108,11 @@ export default function FloatingSocials() {
           </Link>
 
           <Link 
-            href="https://www.youtube.com/@OffiongBassey-zj5rv" 
+            href="https://www.facebook.com/wada.Gift" 
             target="_blank" 
             className="absolute p-1 bg-[#d9edf9] rounded-full top-[130px] right-4 z-50 hover:scale-110 transition-transform"
           >
-            <YoutubeIcon color="black" />
+            <FacebookIcon color="black" />
           </Link>
         </div>
 

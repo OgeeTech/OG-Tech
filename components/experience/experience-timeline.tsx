@@ -8,7 +8,8 @@ import { Separator } from "@/components/ui/separator";
 import { experiences } from "@/data/experience";
 import { useState } from "react";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { StarHeader } from "@/components/shared/star-header";
+import { StarsCanvas } from "../star-background";
+
 
 export function ExperienceTimeline() {
   const [activeTab, setActiveTab] = useState<string>("all");
@@ -35,7 +36,8 @@ export function ExperienceTimeline() {
 
   return (
     <>
-      <StarHeader>
+  
+      <StarsCanvas>
         <div className="container mx-auto px-4 py-12 md:px-6 md:py-24">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -51,7 +53,7 @@ export function ExperienceTimeline() {
             </p>
           </motion.div>
         </div>
-      </StarHeader>
+      </StarsCanvas>
 
       <div className="container mx-auto px-4 pb-12 md:px-6 md:pb-24">
         <div className="mt-8 flex justify-center">
